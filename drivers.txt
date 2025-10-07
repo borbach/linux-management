@@ -1,0 +1,43 @@
+# Linux Driver Update Configuration File
+# Format: vendor_id:device_id|URL
+# Lines starting with # are comments
+#
+# Edit this file to add driver download URLs for your hardware
+# You can find vendor and device IDs from the hardware scan
+# Common vendor IDs: Intel (8086), NVIDIA (10de), AMD (1002), Realtek (10ec)
+
+# Example Intel Network Adapter
+# 8086:15b8|https://downloadcenter.intel.com/download/25016
+
+# Example NVIDIA Graphics Card
+# 10de:1c03|https://www.nvidia.com/Download/index.aspx
+
+# Example AMD Graphics Card
+# 1002:67df|https://www.amd.com/en/support
+
+# Example Realtek Audio
+# 10ec:0887|https://www.realtek.com/en/downloads
+
+# Example Broadcom Wireless
+# 14e4:43a0|https://www.broadcom.com/support/download-search
+
+# ========================================
+# Add your hardware configurations below
+# ========================================
+
+# Template entries (remove # and add actual URLs):
+# vendor_id:device_id|https://example.com/driver_download_url
+
+# Intel devices
+# 8086:xxxx|URL_HERE
+
+# NVIDIA devices
+# 10de:xxxx|URL_HERE
+
+# AMD devices
+# 1002:xxxx|URL_HERE
+
+# Realtek devices
+# 10ec:xxxx|URL_HERE
+
+

@@ -1,0 +1,46 @@
+# Linux Driver Update Configuration File
+# Format: vendor_id:device_id|URL
+# Lines starting with # are comments
+#
+# Edit this file to add driver download URLs for your hardware
+# You can find vendor and device IDs from the hardware scan
+
+# Example entries (replace with actual URLs):
+# 8086:1234|https://downloadcenter.intel.com/download/12345
+# 10de:5678|https://www.nvidia.com/Download/driverResults.aspx
+
+# Detected hardware on this system:
+# 0600]: Intel Corporati00:00.0 Host bridge | 00:00.0 Host bridge (driver: none)
+0600]: Intel Corporati00:00.0 Host bridge|
+# 0300]: Intel Corporati00:02.0 VGA compatible controller | 00:02.0 VGA compatible controller (driver: none)
+0300]: Intel Corporati00:02.0 VGA compatible controller|
+# 1180]: Intel Corporati00:04.0 Signal processing controller | 00:04.0 Signal processing controller (driver: none)
+1180]: Intel Corporati00:04.0 Signal processing controller|
+# 0604]: Intel Corporati00:06.0 PCI bridge | 00:06.0 PCI bridge (driver: none)
+0604]: Intel Corporati00:06.0 PCI bridge|
+# 0880]: Intel Corporati00:08.0 System peripheral | 00:08.0 System peripheral (driver: none)
+0880]: Intel Corporati00:08.0 System peripheral|
+# 0c03]: Intel Corporati00:14.0 USB controller | 00:14.0 USB controller (driver: none)
+0c03]: Intel Corporati00:14.0 USB controller|
+# 0500]: Intel Corporati00:14.2 RAM memory | 00:14.2 RAM memory (driver: none)
+0500]: Intel Corporati00:14.2 RAM memory|
+# 0c80]: Intel Corporati00:15.0 Serial bus controller | 00:15.0 Serial bus controller (driver: none)
+0c80]: Intel Corporati00:15.0 Serial bus controller|
+# 0c80]: Intel Corporati00:15.1 Serial bus controller | 00:15.1 Serial bus controller (driver: none)
+0c80]: Intel Corporati00:15.1 Serial bus controller|
+# 0780]: Intel Corporati00:16.0 Communication controller | 00:16.0 Communication controller (driver: none)
+0780]: Intel Corporati00:16.0 Communication controller|
+# 0604]: Intel Corporati00:1c.0 PCI bridge | 00:1c.0 PCI bridge (driver: none)
+0604]: Intel Corporati00:1c.0 PCI bridge|
+# 0601]: Intel Corporati00:1f.0 ISA bridge | 00:1f.0 ISA bridge (driver: none)
+0601]: Intel Corporati00:1f.0 ISA bridge|
+# 0401]: Intel Corporati00:1f.3 Multimedia audio controller | 00:1f.3 Multimedia audio controller (driver: none)
+0401]: Intel Corporati00:1f.3 Multimedia audio controller|
+# 0c05]: Intel Corporati00:1f.4 SMBus | 00:1f.4 SMBus (driver: none)
+0c05]: Intel Corporati00:1f.4 SMBus|
+# 0c80]: Intel Corporati00:1f.5 Serial bus controller | 00:1f.5 Serial bus controller (driver: none)
+0c80]: Intel Corporati00:1f.5 Serial bus controller|
+# 0108]: Samsung Electro01:00.0 Non-Volatile memory controller | 01:00.0 Non-Volatile memory controller (driver: none)
+0108]: Samsung Electro01:00.0 Non-Volatile memory controller|
+# 0280]: Realtek Semicon02:00.0 Network controller | 02:00.0 Network controller (driver: none)
+0280]: Realtek Semicon02:00.0 Network controller|
